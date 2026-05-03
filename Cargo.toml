@@ -1,0 +1,20 @@
+[workspace]
+resolver = "3"
+members = [
+  "runr",
+  "runr/integration_test",
+]
+
+[workspace.dependencies]
+log = "0.4.29"
+env_logger = "0.11.10"
+anyhow = "1.0.99"
+clap = { version = "4.5.45", features = ["derive"] }
+nix = { version = "0.31.2", features = ["mount", "sched", "hostname", "fs", "user", "signal", "resource", "term"] }
+caps = "0.5.6"
+command-fds = "0.3.2"
+flate2 = "1.1.2"
+tar = "0.4.44"
+oci-spec = "0.9.0"
+serde = "1.0.220"
+serde_json = "1.0.142"

@@ -1,0 +1,15 @@
+[package]
+name = "runr_integration_test"
+version = "0.1.0"
+edition = "2024"
+
+[dev-dependencies]
+runr = { path = "..", artifact = ["bin:runr"], target = "x86_64-unknown-linux-musl" }
+log = { workspace = true }
+env_logger = { workspace = true }
+anyhow = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+oci-spec = { workspace = true }
+testcontainers = "0.27.2"
+tokio = { version = "1", features = ["macros", "test-util"] }
